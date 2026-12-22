@@ -1,0 +1,251 @@
+{
+ "comeco": "jardim",
+ "lugares": {
+  "jardim": {
+   "nome": "Lá fora",
+   "lente": 62,
+   "y": 0,
+   "p": 0,
+   "z": 3.36,
+   "saidas": [
+    {
+     "para": "lobo-varanda",
+     "y": -24.5,
+     "p": 4.2,
+     "texto": "Ir ao Chalé Lobo"
+    },
+    {
+     "para": "suss-varanda",
+     "y": 26.7,
+     "p": -2.8,
+     "texto": "Ir ao Chalé Sussuarana"
+    }
+   ]
+  },
+  "lobo-varanda": {
+   "nome": "Lobo, varanda",
+   "lente": 84,
+   "y": 0,
+   "p": 0,
+   "z": 0.87,
+   "saidas": [
+    {
+     "para": "lobo-quarto",
+     "y": 33.0,
+     "p": -9.1,
+     "texto": "Entrar no quarto"
+    },
+    {
+     "para": "lobo-deck",
+     "y": 10.2,
+     "p": 0.0,
+     "texto": "Ir ao deck"
+    },
+    {
+     "para": "jardim",
+     "y": -24.2,
+     "p": 33.3,
+     "texto": "Voltar ao jardim"
+    }
+   ]
+  },
+  "lobo-deck": {
+   "nome": "Lobo, deck",
+   "lente": 86,
+   "y": 0,
+   "p": 0,
+   "z": 1.31,
+   "saidas": [
+    {
+     "para": "lobo-quarto",
+     "y": -8.5,
+     "p": -7.0,
+     "texto": "Entrar no quarto"
+    },
+    {
+     "para": "lobo-varanda",
+     "y": 12.6,
+     "p": 13.7,
+     "texto": "Varanda"
+    }
+   ]
+  },
+  "lobo-quarto": {
+   "nome": "Lobo, quarto",
+   "lente": 89,
+   "y": 0,
+   "p": 0,
+   "z": 0.86,
+   "saidas": [
+    {
+     "para": "lobo-banheira",
+     "y": -3.4,
+     "p": 10.0,
+     "texto": "Banheira"
+    },
+    {
+     "para": "lobo-varanda",
+     "y": -32.9,
+     "p": 0.0,
+     "texto": "Varanda"
+    },
+    {
+     "para": "lobo-cozinha",
+     "y": 36.7,
+     "p": 22.4,
+     "texto": "Cozinha"
+    }
+   ]
+  },
+  "lobo-banheira": {
+   "nome": "Lobo, banheira",
+   "lente": 79,
+   "y": 0,
+   "p": 0,
+   "z": 0.74,
+   "saidas": [
+    {
+     "para": "lobo-sol",
+     "y": 19.9,
+     "p": 0.0,
+     "texto": "Ver no pôr do sol"
+    },
+    {
+     "para": "lobo-quarto",
+     "y": -26.3,
+     "p": 36.8,
+     "texto": "Voltar ao quarto"
+    }
+   ]
+  },
+  "lobo-sol": {
+   "nome": "Lobo, pôr do sol",
+   "lente": 70,
+   "y": 0,
+   "p": 0,
+   "z": 0.72,
+   "saidas": [
+    {
+     "para": "lobo-banheira",
+     "y": 0.0,
+     "p": 33.2,
+     "texto": "Voltar"
+    }
+   ]
+  },
+  "lobo-cozinha": {
+   "nome": "Lobo, cozinha",
+   "lente": 87,
+   "y": 0,
+   "p": 0,
+   "z": 0.55,
+   "saidas": [
+    {
+     "para": "lobo-quarto",
+     "y": -5.4,
+     "p": 41.2,
+     "texto": "Voltar ao quarto"
+    }
+   ]
+  },
+  "suss-varanda": {
+   "nome": "Sussuarana, varanda",
+   "lente": 82,
+   "y": 0,
+   "p": 0,
+   "z": 1.05,
+   "saidas": [
+    {
+     "para": "suss-sala",
+     "y": -27.5,
+     "p": -9.3,
+     "texto": "Entrar no chalé"
+    },
+    {
+     "para": "jardim",
+     "y": 23.5,
+     "p": 32.5,
+     "texto": "Voltar ao jardim"
+    }
+   ]
+  },
+  "suss-sala": {
+   "nome": "Sussuarana, sala",
+   "lente": 80,
+   "y": 0,
+   "p": 0,
+   "z": 1.25,
+   "saidas": [
+    {
+     "para": "suss-banheira",
+     "y": 28.8,
+     "p": 5.5,
+     "texto": "Banheira"
+    },
+    {
+     "para": "suss-varanda",
+     "y": -11.3,
+     "p": -9.9,
+     "texto": "Varanda"
+    },
+    {
+     "para": "suss-quarto",
+     "y": 9.5,
+     "p": 39.7,
+     "texto": "Ver a cama"
+    }
+   ]
+  },
+  "suss-quarto": {
+   "nome": "Sussuarana, quarto",
+   "lente": 71,
+   "y": 0,
+   "p": 0,
+   "z": 1.35,
+   "saidas": [
+    {
+     "para": "suss-cozinha",
+     "y": -20.4,
+     "p": -8.1,
+     "texto": "Cozinha"
+    },
+    {
+     "para": "suss-sala",
+     "y": 0.0,
+     "p": 35.9,
+     "texto": "Voltar à sala"
+    }
+   ]
+  },
+  "suss-banheira": {
+   "nome": "Sussuarana, banheira",
+   "lente": 74,
+   "y": 0,
+   "p": 0,
+   "z": 1.34,
+   "saidas": [
+    {
+     "para": "suss-sala",
+     "y": 0.0,
+     "p": 39.0,
+     "texto": "Voltar à sala"
+    }
+   ]
+  },
+  "suss-cozinha": {
+   "nome": "Sussuarana, cozinha",
+   "lente": 69,
+   "y": 0,
+   "p": 0,
+   "z": 0.75,
+   "saidas": [
+    {
+     "para": "suss-quarto",
+     "y": 25.6,
+     "p": 11.2,
+     "texto": "Voltar ao quarto"
+    }
+   ]
+  }
+ }
+}
